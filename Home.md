@@ -2,4 +2,4 @@
 
 ## For contributors
 ### Documentation
- * [general data flow](https://github.com/erykpiast/cross-tester/wiki/General-data-flow)
+ * [general notes](https://github.com/erykpiast/cross-tester/wiki/General-notes)
